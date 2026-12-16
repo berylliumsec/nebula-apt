@@ -14,7 +14,14 @@
         "version": "3.0.0-alpha.5"
       }
     ],
-    "stable": []
+    "stable": [
+      {
+        "asset": "Nebula-3.0.73-linux-x86_64.deb",
+        "sha256": "bfbd1922c122bef660f0bb5d022a6aca3ea79490c80e4aa01ccc32358f3ab092",
+        "tag": "nebula-v3.0.73",
+        "version": "3.0.73"
+      }
+    ]
   },
   "schema": 1
 }
